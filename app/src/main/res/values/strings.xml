@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App name -->
+    <string name="app_name">Assignment3</string>
+    <!-- Screen 1 -->
+    <string name="btn_next">Next</string>
+    <string name="text_date">Date</string>
+    <!-- Screen 2 labels -->
+    <string name="label_name">Name</string>
+    <string name="hint_name">Enter your name</string>
+    <string name="label_pin">PIN</string>
+    <string name="hint_pin">Enter your PIN</string>
+    <string name="label_email">Email</string>
+    <string name="hint_email">Enter your email</string>
+
+    <string name="label_gender">Gender</string>
+    <string name="radio_male">Male</string>
+    <string name="radio_female">Female</string>
+    <string name="radio_other">Other</string>
+
+    <string name="label_courses">Interested Courses</string>
+    <string name="course_cloud_computing">cloud computing</string>
+    <string name="course_hci">HCI</string>
+    <string name="course_quantum_computing">quantum computing</string>
+    <string name="course_dsa">DSA</string>
+    <string name="course_cyber_security">cyber security</string>
+    <string name="label_year_graduation">Year of Graduation</string>
+    <string name="btn_previous">&lt;---</string>
+    <string name="btn_next_arrow">---&gt;</string>
+    <!-- Validation messages -->
+    <string name="error_fill_all_fields">Please fill all required fields and select gender</string>
+    <string name="toast_form_successful">Form submission successful!</string>
+    <!-- Screen 3 -->
+    <string name="btn_previous_screen3">Previous</string>
+    <string name="text_user_details">User Details will appear here</string>
+</resources>
